@@ -1,0 +1,21 @@
+# Core data crunching
+pandas>=2.0
+numpy>=1.24
+
+# Free Indian daily/EOD historical data
+jugaad-data>=0.26
+
+# yfinance price panel + charts for the cross-sectional (Margrabe) alpha backtester
+yfinance>=0.2.40
+matplotlib>=3.7
+
+# Local storage of fetched data (fast columnar format)
+pyarrow>=14.0
+
+# Live data + paper trading (used later, not by the backtest)
+# shareconnect
+# websocket-client
+
+# Dashboard
+streamlit>=1.30
+altair>=5.0

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets / credentials (NEVER commit)
+config/.env
+.env
+*.key
+.streamlit/secrets.toml
+
+# Generated artifacts & local data
+output/
+storage/*.db
+storage/.jugaad_cache/
+storage/historical/
+*.parquet
+*.pkl
+
+# Stray logs / OS / editor files
+st2_out.txt
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local agent config
+.claude/

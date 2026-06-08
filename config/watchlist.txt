@@ -1,0 +1,55 @@
+# Your watchlist — one NSE symbol per line. Lines starting with # are ignored,
+# so the sector headers below are just for your organisation.
+# (Use the exact NSE trading symbol, e.g. BAJAJ-AUTO with the hyphen, M&M, etc.)
+#
+# REDUCED to a clean universe: stocks with unadjusted splits/bonuses in the last
+# 5 years (which corrupt price-ratio strategies) have been removed. Re-add them
+# only once corporate-action-adjusted prices are wired in.
+
+# ── IT / Technology ──
+TCS
+INFY
+HCLTECH
+TECHM
+
+# ── Banking ──
+ICICIBANK
+SBIN
+AXISBANK
+
+# ── Financial Services / Insurance ──
+HDFCLIFE
+SBILIFE
+
+# ── Energy / Power ──
+ONGC
+POWERGRID
+
+# ── Automobiles ──
+MARUTI
+M&M
+BAJAJ-AUTO
+EICHERMOT
+
+# ── FMCG / Consumer ──
+HINDUNILVR
+ITC
+TATACONSUM
+
+# ── Pharma / Healthcare ──
+SUNPHARMA
+CIPLA
+DIVISLAB
+
+# ── Metals & Mining ──
+JSWSTEEL
+HINDALCO
+COALINDIA
+
+# ── Infrastructure / Cement ──
+LT
+ULTRACEMCO
+GRASIM
+
+# ── Telecom ──
+BHARTIARTL

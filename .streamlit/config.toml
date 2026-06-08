@@ -1,0 +1,13 @@
+# Quiets Streamlit's startup noise.
+[browser]
+gatherUsageStats = false        # no telemetry, no "collecting usage statistics" banner
+
+[logger]
+level = "error"                 # hide INFO lines (Uvicorn, websocket chatter)
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = true
+
+[server]
+headless = true                 # skip the first-run email prompt
